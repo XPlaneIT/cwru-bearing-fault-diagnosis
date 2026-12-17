@@ -16,5 +16,5 @@ End-to-end predictive maintenance pipeline classifying **10 bearing health state
 | **Random Forest** | 95.96% ± 0.47% | 98.70% ± 0.53% | 0.9869 |
 
 ## Dataset & Future Work
-* **Data Source:** [CWRU Bearing Dataset on Kaggle](https://kaggle.com) (48 kHz, 1 HP load).
+* **Data Source:** [CWRU Bearing Dataset on Kaggle](https://www.kaggle.com/datasets/brjapon/cwru-bearing-datasets) (48 kHz, 1 HP load).
 * **Next Step:** Benchmark a 2D-CNN on the `32 × 32` reshaped segments (`CWRU_48k_load_1_CNN_data.npz`) using the same contiguous blocked validation split.
