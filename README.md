@@ -1,6 +1,6 @@
 # Motor Bearing Fault Diagnosis (CWRU Vibration Dataset)
 
-End-to-end predictive maintenance pipeline classifying **10 bearing health states** (Normal, Ball, Inner Race, and Outer Race defects across 0.007", 0.014", and 0.021" diameters) from 48 kHz accelerometer signals under 1 HP motor load.
+End-to-end predictive maintenance pipeline classifying **10 bearing health states** (Normal, Ball, Inner Race, and Outer Race defects across 0.007", 0.014", and 0.021" diameters) from 48 kHz accelerometer signals under 1 HP motor load. [View a short video description here](https://youtube.com/shorts/fRxktA7MRGk?si=pFtbxaiKvEWoDeS0)
 
 ## Key Engineering Highlights
 * **Multi-Format Signal Alignment & Leakage Prevention:** Verified exact sample-level alignment between pre-computed tabular features (`2,300` windows × `2,048` samples) and raw MATLAB recordings (`DE_time`). Enforced **contiguous time-block splitting** (`GroupKFold`) so adjacent windows from the same continuous run never leak across train and test splits.
